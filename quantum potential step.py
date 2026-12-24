@@ -1,0 +1,10 @@
+m = 9.11 * (10 ** (-31))
+h_bar = 1.05457 * (10 ** (-34))
+E = 16 * (10 ** (-19))
+V = 9 * 1.602 * (10 ** (-19))
+k1 = (2 * m * E) ** 0.5 / h_bar
+k2 = (2 * m * (V - E)) ** 0.5 / h_bar
+T = 4 * k1 * k2 / ((k1 + k2) ** 2) 
+R = 1 - T
+print(f"Transmission coefficient = {T}")
+print(f"Reflection coefficient = {R}")
