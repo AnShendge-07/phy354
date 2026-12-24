@@ -1,0 +1,2 @@
+# phy354
+these include my solutions to the problems in IISC Banglore' comp phy course
